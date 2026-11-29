@@ -104,8 +104,8 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 | [003](submissions/003-gemini-hydrogen/) | Gemini 4 Hydrogen，带浏览器，直接交 GIF | 未通过（观察） | 格式最干净、确实在摆；但整张脸是正面，是「可爱小动物」不是那只狗 |
 | [004](submissions/004-gemini-hydrogen-round2/) | 同上，被要求「先去看 IP 再画」 | 未通过（观察） | 造型明显更接近了（蓬松轮廓、黑点眼）；视角仍是正面 |
 | [005](submissions/005-gemini-hydrogen-round3/) | 同上，拿到官方参考图后重做 | 未通过（判分人） | 姿态元素齐了，但头身比、垂耳、毛边、表情、爪子都不是那只狗；绳几乎平行、吊点在画外，摆起来像相机在歪 |
-| [006](submissions/006-claude-sonnet-free/) | 免费版 Claude，clone 仓库、量官图比例后手绘 | 未通过（判分人） | 毛边、垂耳、圆手都有了；但不是那只狗，秋千方向也不对 |
-| [007](submissions/007-claude-sonnet-free-round2/) | 同上，改成前后荡（缩放+上下位移） | 未通过（判分人） | 循环最平、实现了前后荡；但狗仍不对，且「秋千的表现方向」在判分人眼里仍不对 |
+| [006](submissions/006-claude-sonnet-free/) | 免费版 Claude（Sonnet 5.5 / Effort Extra），clone 仓库、量官图比例后手绘 | 未通过（判分人） | 毛边、垂耳、圆手都有了；但不是那只狗，秋千方向也不对 |
+| [007](submissions/007-claude-sonnet-free-round2/) | 同上（Sonnet 5.5 / Effort Extra），改成前后荡（缩放+上下位移） | 未通过（判分人） | 循环最平、实现了前后荡；但狗仍不对，且「秋千的表现方向」在判分人眼里仍不对 |
 
 ## 仓库结构
 
