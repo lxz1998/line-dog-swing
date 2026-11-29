@@ -80,6 +80,7 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 | [001](submissions/001-free-chatgpt/) | 免费版 ChatGPT 写的 Pillow 脚本，贝塞尔路径 | 待判 | 结构对、狗够大；头是正面嘴脸是侧面，爪子没搭上绳 |
 | [002](submissions/002-free-chatgpt-round2/) | 同一模型，收到两条修正后重写 | 未通过（作者自评） | 单耳、爪锁绳都改对了；头变大 40% 吃掉身体，比 001 更差 |
 | [003](submissions/003-gemini-hydrogen/) | Gemini 4 Hydrogen，带浏览器，直接交 GIF | 未通过（观察） | 格式最干净、确实在摆；但整张脸是正面，是「可爱小动物」不是那只狗 |
+| [004](submissions/004-gemini-hydrogen-round2/) | 同上，被要求「先去看 IP 再画」 | 未通过（观察） | 造型明显更接近了（蓬松轮廓、黑点眼）；视角仍是正面 |
 
 ## 仓库结构
 
