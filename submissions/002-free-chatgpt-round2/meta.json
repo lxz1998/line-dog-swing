@@ -1,0 +1,11 @@
+{
+  "id": "002",
+  "method": "同一个免费版 ChatGPT，收到两条修正后重写（单侧垂耳 + 爪子锁绳）",
+  "model": "ChatGPT 免费版（具体型号未记录）",
+  "date": "2026-11-29",
+  "wall_time": "未知",
+  "attempts": 2,
+  "self_verdict": "两条修正落地了，但头变大到吃掉身体，整体比 001 更差",
+  "human_verdict": "pending",
+  "note": "代码与产物原样，未做修改。运行 Python 3.15 + Pillow 13，一次跑通。"
+}
