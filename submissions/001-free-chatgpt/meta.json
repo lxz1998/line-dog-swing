@@ -7,5 +7,10 @@
   "attempts": 1,
   "self_verdict": "自评未通过：狗画得出来，但不是那只 Maltese；爪子没搭在绳上",
   "human_verdict": "pending",
-  "note": "代码与产物由作者原样提供，未做任何修改。运行环境 Python 3.15 + Pillow 13，耗时 1.76 s。"
+  "note": "代码与产物由作者原样提供，未做任何修改。运行环境 Python 3.15 + Pillow 13，耗时 1.76 s。",
+  "model_settings": {
+    "effort": "default",
+    "client": "官方网页/客户端，无档位可选",
+    "note": "界面不提供思考强度档位，实际强度未知，未记录"
+  }
 }

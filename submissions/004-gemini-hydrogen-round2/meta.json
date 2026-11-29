@@ -7,5 +7,10 @@
   "attempts": 2,
   "self_verdict": "自述已对照 @moonlab_studio 实际造型：去掉熊样下巴/肩线/腮红，改头身一体蓬松轮廓、头顶两侧垂耳、黑点眼、小张嘴笑",
   "human_verdict": "pending",
-  "note": "桌面原文件 Code_Generated_Image (1).gif，md5 4e12feac6d286cf84d056822b76eabb5，未做修改。"
+  "note": "桌面原文件 Code_Generated_Image (1).gif，md5 4e12feac6d286cf84d056822b76eabb5，未做修改。",
+  "model_settings": {
+    "effort": "default",
+    "client": "官方网页/客户端，无档位可选",
+    "note": "界面不提供思考强度档位，实际强度未知，未记录"
+  }
 }

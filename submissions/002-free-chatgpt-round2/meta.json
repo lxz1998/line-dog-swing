@@ -7,5 +7,10 @@
   "attempts": 2,
   "self_verdict": "两条修正落地了，但头变大到吃掉身体，整体比 001 更差",
   "human_verdict": "pending",
-  "note": "代码与产物原样，未做修改。运行 Python 3.15 + Pillow 13，一次跑通。"
+  "note": "代码与产物原样，未做修改。运行 Python 3.15 + Pillow 13，一次跑通。",
+  "model_settings": {
+    "effort": "default",
+    "client": "官方网页/客户端，无档位可选",
+    "note": "界面不提供思考强度档位，实际强度未知，未记录"
+  }
 }

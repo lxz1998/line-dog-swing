@@ -7,5 +7,10 @@
   "attempts": 1,
   "self_verdict": "自述「符合题目要求，可缩到 100×86 检验」",
   "human_verdict": "pending",
-  "note": "作者直接下载到桌面的原文件 Code_Generated_Image.gif，md5 d852b04ce5d10ae2ce4b08d29a27ed41，未做修改。本机未收到它的生成代码。"
+  "note": "作者直接下载到桌面的原文件 Code_Generated_Image.gif，md5 d852b04ce5d10ae2ce4b08d29a27ed41，未做修改。本机未收到它的生成代码。",
+  "model_settings": {
+    "effort": "default",
+    "client": "官方网页/客户端，无档位可选",
+    "note": "界面不提供思考强度档位，实际强度未知，未记录"
+  }
 }
