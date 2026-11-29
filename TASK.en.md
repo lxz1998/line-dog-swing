@@ -30,7 +30,8 @@ So: transparent background, no backdrop colour, no white halo. It has to stay re
 - **Loop**: the last frame joins the first; one full swing takes 2–3 s; no skipped frames, no one-off wind-up move
 - **View**: side view. The whole assembly swings about the centre of the top bar, ±10°–15°
 - **Structure**: one top bar, two **parallel** ropes, one seat board. The ropes are vertical parallels, not a V pulled from a single point
-- **Dog**: sits on the board, both front paws on the two ropes, head in profile facing one side; the body rests on the board, nothing floats
+- **Dog**: sits on the board, both front paws on the two ropes; head in profile (**only one floppy ear visible** — two symmetric ears read as a front-facing head, and then head and body fight each other); the body rests on the board, nothing floats
+- **Paws on the ropes**: the paws sit on the ropes (two fixed vertical x positions), not next to them
 - **Line**: dark strokes, thick enough. At 100×86 it must not dissolve into grey mush
 - **Scale (the one everybody gets wrong)**: the canvas is 208 wide, so draw the dog **75–95 wide**; shown at 100 wide the dog is only 36–46 px. Lay it out at 100×86 first — "just draw it bigger" is not the fix. Both attempts so far (ours and one free model's) drew it ≈40 wide, which collapses to 20 px and turns the face into mush
 - **The top bar is fixed**: what swings is the ropes, the board, the dog. Rotating the bar with them is wrong (a real swing's bar does not move)

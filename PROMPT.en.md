@@ -15,7 +15,7 @@ You are an illustrator and a programmer. Produce one GIF: the line-art dog swing
 - 24 frames, one full swing in 2.4 s, seamless loop (last frame joins the first)
 - Transparent background
 - Side view: one top bar, two **parallel** ropes, one seat board, swinging ±13° about the centre of the bar; **the bar stays fixed** — the ropes, board and dog are what move
-- The dog sits on the board, both front paws on the two ropes; the dog must move with the board, never float off it
+- The dog sits on the board, both front paws on the two ropes (paws on the ropes' x positions, not beside them); head in profile with **only one visible floppy ear** — two symmetric ears read as a front-facing head; the dog must move with the board, never float off it
 - Thick strokes: at 100×86 it must not dissolve into grey lines
 
 **Output**
