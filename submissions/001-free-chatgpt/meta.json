@@ -1,0 +1,11 @@
+{
+  "id": "001",
+  "method": "免费版 ChatGPT 直接写 Pillow 脚本（贝塞尔路径画狗，整体刚体旋转）",
+  "model": "ChatGPT 免费版（具体型号未记录）",
+  "date": "2026-11-29",
+  "wall_time": "未知（中途三次「分析出错」）",
+  "attempts": 1,
+  "self_verdict": "自评未通过：狗画得出来，但不是那只 Maltese；爪子没搭在绳上",
+  "human_verdict": "pending",
+  "note": "代码与产物由作者原样提供，未做任何修改。运行环境 Python 3.15 + Pillow 13，耗时 1.76 s。"
+}
