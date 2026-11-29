@@ -2,40 +2,31 @@
 
 > Hand this whole file to any AI. It does not need extra explanation, and it does not need a scoring rubric.
 >
-> **Free tier / no code execution?** Use [PROMPT.en.md](PROMPT.en.md) instead: 1.5k characters of plain text that asks only for a script, which you run locally. This full task plus a repo URL will burn the free budget before anything gets drawn.
-
-## Deliverable
-
-One **GIF** that opens by itself: a line-art dog swinging back and forth, seamlessly looping.
-
-Frame sequences (PNG) plus a frame rate also work, but a GIF is preferred.
-
-## Where it will be used
-
-It goes into the display strip at the top of a small desktop calculator: **100×86 pixels** on screen, light cream background.
-
-So: transparent background, no backdrop colour, no white halo. It has to stay recognisable when scaled down to 100×86.
+> **Free tier / no code execution?** Use [PROMPT.en.md](PROMPT.en.md) instead: plain text that asks only for a script, which you run locally. This full task plus a repo URL will burn the free budget before anything gets drawn.
 
 ## Which dog, exactly
 
 **Line-dog Maltese**, the cartoon IP by the Korean illustrator **moonlab_studio** (Instagram [@moonlab_studio](https://www.instagram.com/moonlab_studio/)).
 
 - Only the **white Maltese** is in scope; the yellow golden retriever from the same IP is its friend and does not appear here
-- Key shapes: white body, thick black outline, floppy ear, open smile, short legs, deadpan-cute face
-- This repo does not host the original artwork. To compare, look at the artist's Instagram
+- The official "dog on a swing" illustration is the pose reference: [refs/official-swing.jpg](refs/official-swing.jpg)
+- This repo hosts that image for evaluation reference only; copyright belongs to moonlab_studio
 
 ## Hard requirements
 
 - **Canvas**: 208×172, or any size with the same aspect ratio; it gets scaled to 100×86 for display
+- **View**: **front-facing and symmetric.** The dog faces the viewer sitting on the board — not a side profile
+- **Ears**: two, hanging down on both sides of the head (that is how the official art does it)
+- **Paws**: both front paws are raised to hold the two ropes; the paws sit **on** the ropes
+- **Board**: a thick dark-brown wooden seat; the dog sits on it
+- **Ropes**: two, coming down from above the frame to the ends of the board. **No crossbar is drawn** (it is above the frame)
+- **Swing axis: front-to-back.** The dog and board come toward the viewer and go away (closer = larger and lower, farther = smaller and higher). **Not a left-right swing**, and not "rotate the whole picture" to fake the motion
+- **Composition follows the official art**: the two ropes are near-parallel and the whole swing is tilted about 20° in the frame; the board tilts with the ropes; the dog stays basically upright
 - **Loop**: the last frame joins the first; one full swing takes 2–3 s; no skipped frames, no one-off wind-up move
-- **View**: side view. The whole assembly swings about the centre of the top bar, ±10°–15°
-- **Structure**: one top bar, two **parallel** ropes, one seat board. The ropes are vertical parallels, not a V pulled from a single point
-- **Dog**: sits on the board, both front paws on the two ropes; head in profile (**only one floppy ear visible** — two symmetric ears read as a front-facing head, and then head and body fight each other); the body rests on the board, nothing floats
-- **Paws on the ropes**: the paws sit on the ropes (two fixed vertical x positions), not next to them
-- **Line**: dark strokes, thick enough. At 100×86 it must not dissolve into grey mush
-- **Scale (the one everybody gets wrong)**: the canvas is 208 wide, so draw the dog **75–95 wide**; shown at 100 wide the dog is only 36–46 px. Lay it out at 100×86 first — "just draw it bigger" is not the fix. Both attempts so far (ours and one free model's) drew it ≈40 wide, which collapses to 20 px and turns the face into mush
-- **The top bar is fixed**: what swings is the ropes, the board, the dog. Rotating the bar with them is wrong (a real swing's bar does not move)
-- **Character**: the Maltese above — white body, thick black outline, floppy ear (pale pink inside), open smile with a small pink tongue, short legs. Getting the shape right matters more than adding detail
+- **Transparent**: no background, no white halo
+- **Scale**: the canvas is 208 wide, so draw the dog **75–95 wide**; shown at 100 wide the dog is only 36–46 px. Lay it out at 100×86 first — "just draw it bigger" is not the fix
+- **Line**: thick black outline, fluffy white silhouette. At 100×86 it must not dissolve into grey lines
+- **Decorative extras**: the official art has a deerstalker cap and a plaid bow tie; either way is fine and neither counts in the verdict
 
 ## Not allowed
 
