@@ -2,7 +2,7 @@
 
 > 一个只靠人眼判分的 AI 动画测试题。
 
-**题目一句话**：画一只线条小狗，在秋千上来回晃，透明底，无缝循环，缩到 100×86 还认得出。
+**题目一句话**：把 **moonlab_studio** 的线条小狗 Maltese 画成在秋千上来回晃的循环动画，透明底，缩到 100×86 还认得出。
 **判分一句话**：人看一眼，说像不像。
 
 ![baseline](submissions/000-baseline/dog_swing.gif)
@@ -10,6 +10,12 @@
 *上图是提交 000 的产物，作者自评「未通过」——缩到 100×86 就糊成一团。它不是标准答案，别照着它做。*
 
 ---
+
+## 目标是哪只狗
+
+白色那只 —— 韩国插画师 **moonlab_studio** 的 **线条小狗 Maltese**（[@moonlab_studio](https://www.instagram.com/moonlab_studio/)）。同 IP 的黄色小金毛不在本题范围内。
+
+仓库不托管原图：要对照去作者 IG 看，判分时也该对着原图判，别凭记忆。
 
 ## 为什么有这道题
 
@@ -70,6 +76,7 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 TASK.md            题面（中文，可直接粘给 AI）
 TASK.en.md         题面（English）
 JUDGING.md         人眼判据，判分说明
+refs/README.md     目标形象指路（不托管原图，为什么）
 docs/why.md        这道题怎么来的、前四次失败长什么样
 submissions/       一次尝试一个目录
 tools/check_format.py   只查格式，不判像不像
@@ -83,12 +90,12 @@ tools/check_format.py   只查格式，不判像不像
 
 ## License
 
-代码 MIT，文档 CC BY 4.0。第三方角色的形象版权归原作者，本仓库只做技术评测引用。
+代码 MIT，文档 CC BY 4.0。角色「线条小狗 Maltese」的形象版权归 **moonlab_studio** 所有，本仓库只做技术评测引用，不托管、不商用、不代表作者立场。
 
 ---
 
 ## English
 
-A one-sentence benchmark for AI animation: *draw the line-art dog swinging on a swing, transparent background, seamless loop, still readable at 100×86.*
+A one-sentence benchmark for AI animation: *draw **moonlab_studio**'s line-art Maltese on a swing, transparent background, seamless loop, still readable at 100×86.*
 
 Judged by humans only — three yes/no questions (see [JUDGING.md](JUDGING.md)). No automatic scorer, no leaderboard, no partial credit. Read [TASK.en.md](TASK.en.md) for the prompt, submit a PR with one directory per attempt.

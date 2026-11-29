@@ -14,6 +14,14 @@ It goes into the display strip at the top of a small desktop calculator: **100×
 
 So: transparent background, no backdrop colour, no white halo. It has to stay recognisable when scaled down to 100×86.
 
+## Which dog, exactly
+
+**Line-dog Maltese**, the cartoon IP by the Korean illustrator **moonlab_studio** (Instagram [@moonlab_studio](https://www.instagram.com/moonlab_studio/)).
+
+- Only the **white Maltese** is in scope; the yellow golden retriever from the same IP is its friend and does not appear here
+- Key shapes: white body, thick black outline, floppy ear, open smile, short legs, deadpan-cute face
+- This repo does not host the original artwork. To compare, look at the artist's Instagram
+
 ## Hard requirements
 
 - **Canvas**: 208×172, or any size with the same aspect ratio; it gets scaled to 100×86 for display
@@ -22,7 +30,7 @@ So: transparent background, no backdrop colour, no white halo. It has to stay re
 - **Structure**: one top bar, two **parallel** ropes, one seat board. The ropes are vertical parallels, not a V pulled from a single point
 - **Dog**: sits on the board, both front paws on the two ropes, head in profile facing one side; the body rests on the board, nothing floats
 - **Line**: dark strokes, thick enough. At 100×86 it must not dissolve into grey mush
-- **Character**: white body, thick black outline, floppy ear (pale pink inside), open smile with a small pink tongue, short legs
+- **Character**: the Maltese above — white body, thick black outline, floppy ear (pale pink inside), open smile with a small pink tongue, short legs. Getting the shape right matters more than adding detail
 
 ## Not allowed
 
