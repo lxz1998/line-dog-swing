@@ -37,6 +37,13 @@
 
 不需要跑任何评测脚本。`tools/check_format.py` 只挡「明显不成立的提交」（不是 GIF、没循环、比例不对），它不判断像不像。
 
+```bash
+pip install -r requirements.txt
+python tools/check_format.py submissions/000-baseline/dog_swing.gif
+# [ok] is GIF / 24 frames / 208x172 / 2.40s / loop / transparency / seamless wrap
+# FORMAT OK
+```
+
 ## 判分
 
 三条，全是是非题，[JUDGING.md](JUDGING.md) 里有原话：
