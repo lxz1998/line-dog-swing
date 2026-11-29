@@ -1,6 +1,8 @@
 # Task: the line-art dog on a swing
 
 > Hand this whole file to any AI. It does not need extra explanation, and it does not need a scoring rubric.
+>
+> **Free tier / no code execution?** Use [PROMPT.en.md](PROMPT.en.md) instead: 1.5k characters of plain text that asks only for a script, which you run locally. This full task plus a repo URL will burn the free budget before anything gets drawn.
 
 ## Deliverable
 

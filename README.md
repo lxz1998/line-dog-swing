@@ -36,10 +36,14 @@
 
 ## 怎么玩
 
-1. 把 [TASK.md](TASK.md) 整段丢给任意 AI（能写代码、能跑工具的更好；纯聊天模型也行，让它输出图片）。
-2. 收它的产物：一个 `dog_swing.gif`。
+1. 选题面：
+   - 有代码执行的（本地 Python、付费模型）：把 [TASK.md](TASK.md) 整段丢给它
+   - **只有聊天框 / 免费额度**：粘 [PROMPT.md](PROMPT.md)，别贴仓库链接——浏览 + 数据分析会把额度烧在还没开始画之前
+2. 收产物：`dog_swing.gif`；没执行环境就收它的 Python 脚本，你在本地跑一遍。
 3. 按 [JUDGING.md](JUDGING.md)，缩到 100×86 看 5 秒，回答三个是非题。
 4. 提交 PR，一个目录一次尝试。
+
+卡在哪、免费模型怎么活下来，见 [docs/RUNNING.md](docs/RUNNING.md)。
 
 不需要跑任何评测脚本。`tools/check_format.py` 只挡「明显不成立的提交」（不是 GIF、没循环、比例不对），它不判断像不像。
 
@@ -73,13 +77,17 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 ## 仓库结构
 
 ```
-TASK.md            题面（中文，可直接粘给 AI）
+TASK.md            题面（完整版，有代码执行时用）
 TASK.en.md         题面（English）
+PROMPT.md          精简题面（1500 字，免费模型/无工具用这个）
+PROMPT.en.md       Compact prompt (English)
 JUDGING.md         人眼判据，判分说明
+docs/RUNNING.md    三种交卷方式，免费额度怎么不烧光
 refs/README.md     目标形象指路（不托管原图，为什么）
 docs/why.md        这道题怎么来的、前四次失败长什么样
 submissions/       一次尝试一个目录
 tools/check_format.py   只查格式，不判像不像
+tools/build_gif.py      帧序列打包成透明循环 GIF
 ```
 
 ## 不做的事
