@@ -1,0 +1,11 @@
+{
+  "id": "003",
+  "method": "Gemini 4 Hydrogen（带远程浏览器）自己生成，交付的是 GIF 而非代码",
+  "model": "Gemini 4 Hydrogen",
+  "date": "2026-11-29",
+  "wall_time": "未知",
+  "attempts": 1,
+  "self_verdict": "自述「符合题目要求，可缩到 100×86 检验」",
+  "human_verdict": "pending",
+  "note": "作者直接下载到桌面的原文件 Code_Generated_Image.gif，md5 d852b04ce5d10ae2ce4b08d29a27ed41，未做修改。本机未收到它的生成代码。"
+}
