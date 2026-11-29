@@ -5,7 +5,7 @@
   "date": "2026-11-29",
   "wall_time": "未知（网页抓取被限流，改用 git clone）",
   "attempts": 1,
-  "self_verdict": "自评「大概像」，不敢说「就是那只」；脸型耳朵比官方更圆更软",
-  "human_verdict": "pending",
+  "self_verdict": "自评「大概像」；判分人否——不是那只狗，秋千方向也不对",
+  "human_verdict": "fail",
   "note": "gif 与 make_dog_swing.py 原样；本机重跑复现（184,181 B，48 帧 2.40s）。产物由提交者打包为 files.zip 提供。"
 }
