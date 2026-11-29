@@ -1,0 +1,11 @@
+{
+  "id": "000",
+  "method": "Pillow 矢量绘制 + 刚体旋转 + 24 帧",
+  "model": "deepseek-v4-flash（DSH agent 写脚本）",
+  "date": "2026-11-29",
+  "wall_time": "~35m",
+  "attempts": 6,
+  "self_verdict": "未通过——208×172 下勉强能认，缩到 100×86 糊成一团",
+  "human_verdict": "pending",
+  "note": "这条是仓库自带的基线，用来说明一次提交长什么样，不是标准答案。"
+}

@@ -1,0 +1,9 @@
+# 运行时产物
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 判分时的临时文件
+preview_*.png
+_small*.png
