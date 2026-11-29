@@ -57,12 +57,10 @@ def px(v: float) -> int:
 
 
 # ---------------------------------------------------------------- parts
-def draw_swing(angle: float) -> Image.Image:
-    """Rigid assembly: bar + two parallel ropes + board, rotated about the pivot."""
+def draw_beam() -> Image.Image:
+    """The beam is the frame of the swing: it does NOT move."""
     layer = Image.new("RGBA", (round(W * SS * S), round(H * SS * S)), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-
-    # top bar
     d.line(
         [pt(PIVOT[0] - BAR_HALF, PIVOT[1]), pt(PIVOT[0] + BAR_HALF, PIVOT[1])],
         fill=ROPE,
@@ -72,6 +70,13 @@ def draw_swing(angle: float) -> Image.Image:
         [pt(PIVOT[0] - 5, PIVOT[1] - 5), pt(PIVOT[0] + 5, PIVOT[1] + 5)],
         fill=ROPE,
     )
+    return layer
+
+
+def draw_swing(angle: float) -> Image.Image:
+    """Rigid assembly: two parallel ropes + board, rotated about the beam centre."""
+    layer = Image.new("RGBA", (round(W * SS * S), round(H * SS * S)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
 
     # two parallel ropes
     for dx in (-ROPE_DX, ROPE_DX):
@@ -179,6 +184,7 @@ def compose(frame_index: int) -> Image.Image:
     angle = AMPLITUDE * math.sin(2 * math.pi * t)
 
     canvas = Image.new("RGBA", (round(W * SS * S), round(H * SS * S)), (0, 0, 0, 0))
+    canvas.alpha_composite(draw_beam())
     canvas.alpha_composite(draw_swing(angle))
 
     # the dog must ride the board: rotate it only a little (lean), but move its

@@ -32,6 +32,8 @@ So: transparent background, no backdrop colour, no white halo. It has to stay re
 - **Structure**: one top bar, two **parallel** ropes, one seat board. The ropes are vertical parallels, not a V pulled from a single point
 - **Dog**: sits on the board, both front paws on the two ropes, head in profile facing one side; the body rests on the board, nothing floats
 - **Line**: dark strokes, thick enough. At 100×86 it must not dissolve into grey mush
+- **Scale (the one everybody gets wrong)**: the canvas is 208 wide, so draw the dog **75–95 wide**; shown at 100 wide the dog is only 36–46 px. Lay it out at 100×86 first — "just draw it bigger" is not the fix. Both attempts so far (ours and one free model's) drew it ≈40 wide, which collapses to 20 px and turns the face into mush
+- **The top bar is fixed**: what swings is the ropes, the board, the dog. Rotating the bar with them is wrong (a real swing's bar does not move)
 - **Character**: the Maltese above — white body, thick black outline, floppy ear (pale pink inside), open smile with a small pink tongue, short legs. Getting the shape right matters more than adding detail
 
 ## Not allowed
