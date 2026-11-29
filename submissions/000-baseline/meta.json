@@ -1,7 +1,7 @@
 {
   "id": "000",
   "method": "Pillow 矢量绘制 + 刚体旋转 + 24 帧",
-  "model": "deepseek-flash（DSH 里的 agent 零件）",
+  "model": "DeepSeek-V4.1-Flash",
   "date": "2026-11-29",
   "wall_time": "~35m",
   "attempts": 6,
@@ -9,8 +9,9 @@
   "human_verdict": "pending",
   "note": "这条是仓库自带的基线，用来说明一次提交长什么样，不是标准答案。",
   "model_settings": {
-    "effort": "MAX",
-    "client": "DeepSeek Harness",
-    "note": "DSH 侧注入的思考强度为 MAX"
+    "reasoning_level": "Max",
+    "multi_agent_team": "关闭",
+    "client": "DeepSeek Harness (DSH)",
+    "note": "推理等级 Max；智能体团队协作关闭，单智能体作答"
   }
 }
