@@ -5,7 +5,7 @@
   "date": "2026-11-29",
   "wall_time": "未知",
   "attempts": 3,
-  "self_verdict": "自述按官方姿态重画：正面、双耳、举爪抓绳、斜绳无横梁、深棕厚板",
-  "human_verdict": "pending",
+  "self_verdict": "按官方姿态重画了，但头身比、耳、毛边、表情、爪子都不是那只狗；秋千的吊点在画外、绳几乎平行，摆起来像相机在歪",
+  "human_verdict": "fail",
   "note": "gif 与 make_dog_swing.py 均为原样；本机把输出目录改成 D:\\Projects\\_scratch\\gemini3\\run\\out 后跑通（119,552 B，24 帧 208×172），证明代码可复现。"
 }
