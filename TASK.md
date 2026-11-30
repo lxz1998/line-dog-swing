@@ -43,8 +43,11 @@
 
 ```
 dog_swing.gif        必需
+meta.json            必需：这一版的模型、入口、工具与改动记录，照 submissions/_TEMPLATE/ 填
 make_*.py            强烈建议：生成它的脚本
 README.md            可选：你这一版的思路、试错记录
 ```
+
+`meta.json` 里的型号由**收卷的人**核着填，不用让 AI 自报版本；它自己说了什么，原样记进 `model_claimed`，只当线索。
 
 好不好看、像不像，不由你自评，也不由任何脚本打分——交上来，人看。

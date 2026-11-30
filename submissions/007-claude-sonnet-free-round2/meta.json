@@ -2,6 +2,14 @@
   "id": "007",
   "method": "免费版 Claude 第二轮：按前后荡重写几何（整组缩放 + 上下位移，无旋转）",
   "model": "Claude Sonnet 5.5（免费档）",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": [
+    "code-exec",
+    "web-browse"
+  ],
+  "reconstructed": "none",
+  "reconstruction_note": "",
   "date": "2026-11-29",
   "wall_time": "未知",
   "attempts": 2,

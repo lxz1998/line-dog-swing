@@ -61,7 +61,7 @@
 1. 选题面：
    - 有代码执行的（本地 Python、付费模型）：把 [TASK.md](TASK.md) 整段丢给它
    - **只有聊天框 / 免费额度**：粘 [PROMPT.md](PROMPT.md)，别贴仓库链接——浏览 + 数据分析会把额度烧在还没开始画之前
-2. 收产物：`dog_swing.gif`；没执行环境就收它的 Python 脚本，你在本地跑一遍。
+2. 收产物：`dog_swing.gif`；没执行环境就收它的 Python 脚本，你在本地跑一遍。顺手把 `meta.json` 填了——型号、入口、用没用工具，由你核着填，不让模型自报。
 3. 按 [JUDGING.md](JUDGING.md)，缩到 100×86 看 5 秒，回答三个是非题。
 4. 提交 PR，一个目录一次尝试。
 
@@ -71,10 +71,14 @@
 
 ```bash
 pip install -r requirements.txt
-python tools/check_format.py submissions/000-baseline/dog_swing.gif
+python tools/check_format.py submissions/000-baseline
 # [ok] is GIF / 24 frames / 208x172 / 2.40s / loop / transparency / seamless wrap
+# [ok] meta.json  required keys present
 # FORMAT OK
+# META OK
 ```
+
+传目录会顺带查 `meta.json`；缺了报 `META MISSING`，字段不齐报 `META INCOMPLETE`，但**不改变** `FORMAT OK` 的判定——格式与元数据是两回事。
 
 ## 判分
 
@@ -129,7 +133,7 @@ JUDGING.md         人眼判据，判分说明
 docs/RUNNING.md    三种交卷方式，免费额度怎么不烧光
 refs/README.md     目标形象指路（不托管原图，为什么）
 docs/why.md        这道题怎么来的、前四次失败长什么样
-submissions/       一次尝试一个目录
+submissions/       一次尝试一个目录；`_TEMPLATE/` 是 meta.json 模板与字段说明
 tools/check_format.py   只查格式，不判像不像
 tools/build_gif.py      帧序列打包成透明循环 GIF
 ```

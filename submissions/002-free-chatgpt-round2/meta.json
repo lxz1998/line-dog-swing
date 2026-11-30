@@ -2,6 +2,13 @@
   "id": "002",
   "method": "同一个免费版 ChatGPT，收到两条修正后重写（单侧垂耳 + 爪子锁绳）",
   "model": "ChatGPT 免费版（具体型号未记录）",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": [
+    "no-code-exec"
+  ],
+  "reconstructed": "none",
+  "reconstruction_note": "",
   "date": "2026-11-29",
   "wall_time": "未知",
   "attempts": 2,

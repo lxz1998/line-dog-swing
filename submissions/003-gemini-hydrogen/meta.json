@@ -2,6 +2,14 @@
   "id": "003",
   "method": "Gemini 4 Hydrogen（带远程浏览器）自己生成，交付的是 GIF 而非代码",
   "model": "Gemini 4 Hydrogen",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": [
+    "remote-browser",
+    "code-exec"
+  ],
+  "reconstructed": "code-not-received",
+  "reconstruction_note": "",
   "date": "2026-11-29",
   "wall_time": "未知",
   "attempts": 1,

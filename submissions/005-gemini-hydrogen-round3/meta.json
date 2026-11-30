@@ -2,6 +2,15 @@
   "id": "005",
   "method": "Gemini 4 Hydrogen 拿着官方参考图重做（第三轮）",
   "model": "Gemini 4 Hydrogen",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": [
+    "remote-browser",
+    "code-exec",
+    "saw-reference-image"
+  ],
+  "reconstructed": "none",
+  "reconstruction_note": "仅把脚本里写死的沙箱输出目录改成本地临时目录，绘图逻辑未改",
   "date": "2026-11-29",
   "wall_time": "未知",
   "attempts": 3,

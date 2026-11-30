@@ -2,6 +2,13 @@
   "id": "000",
   "method": "Pillow 矢量绘制 + 刚体旋转 + 24 帧",
   "model": "DeepSeek-V4.1-Flash",
+  "model_claimed": null,
+  "channel": "local",
+  "tools": [
+    "code-exec"
+  ],
+  "reconstructed": "none",
+  "reconstruction_note": "",
   "date": "2026-11-29",
   "wall_time": "~35m",
   "attempts": 6,

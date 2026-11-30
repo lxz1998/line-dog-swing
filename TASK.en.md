@@ -43,8 +43,11 @@
 
 ```
 dog_swing.gif        required
+meta.json            required: model, channel, tools, and what was changed — copy submissions/_TEMPLATE/
 make_*.py            strongly encouraged: the generator
 README.md            optional: your approach and what you tried
 ```
+
+The `model` field is filled by the person collecting the submission (UI name / API `model` parameter / plan tier), not self-reported by the AI. Whatever the AI says about itself goes into `model_claimed` verbatim, as a lead only.
 
 Whether it looks right is not for you to grade and not for any script to score. Submit it; a human looks.
