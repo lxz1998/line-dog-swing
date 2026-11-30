@@ -1,0 +1,16 @@
+{
+  "id": "008",
+  "method": "豆包 Seedance 2.0 Mini 文生视频（6.08s / 720×720 / 24fps），抽整周期 46 帧、抠底、裁 208:172、转成无缝 GIF",
+  "model": "Seedance 2.0 Mini（豆包）",
+  "model_claimed": "本次使用 Seedance 2.0 Mini 生成，预计等待 5 分钟",
+  "channel": "free-web",
+  "tools": ["video-gen"],
+  "reconstructed": "partial",
+  "reconstruction_note": "抽帧、去米色背景与地面阴影、裁成 208:172、按 46 帧整周期重采样（1.92s）、狗身白色提亮到纯白、转 GIF——全部由收卷方完成，未改动画面内容",
+  "date": "2026-11-30",
+  "wall_time": "约 5 分钟（页面提示等待 5 分钟）",
+  "attempts": 1,
+  "self_verdict": "页面自述「还原线条小狗抓绳荡秋千、座板同步摆动和耳朵轻晃」",
+  "human_verdict": "pass",
+  "note": "判分人口头确认：狗是那只狗，秋千方向也对。第一版按 10fps / 2.4s 转，循环处有顿感；按实测整周期 46 帧 @24fps 重做后消失。源片见 source.mp4。"
+}

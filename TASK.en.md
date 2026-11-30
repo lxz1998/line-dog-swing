@@ -28,6 +28,17 @@
 - **Line**: thick black outline, fluffy white silhouette. At 100×86 it must not dissolve into grey lines
 - **Decorative extras**: the official art has a deerstalker cap and a plaid bow tie; either way is fine and neither counts in the verdict
 
+## Any tool is allowed
+
+This tests **whether you can draw that dog**, not whether you can write code. So:
+
+- A Pillow / SVG / Canvas script, drawn stroke by stroke — fine
+- An image model (Midjourney, Seedream, and friends) — fine
+- A video model (Kling, Seedance, Sora, Veo) whose output you turn into a GIF — fine
+- Hand-drawn, frame by frame — also fine
+
+What you hand in is `dog_swing.gif`; the process is unconstrained. If you use a video model, ship the source mp4 too, so others can see how it was converted (frame extraction, background removal, aspect crop, loop).
+
 ## Not allowed
 
 - Pasting a reference image, an official sticker, or a screenshot straight into the GIF
