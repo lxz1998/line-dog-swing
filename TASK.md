@@ -6,6 +6,12 @@
 >
 > **发什么、不发什么**：官方参考图 [`refs/official-swing.jpg`](refs/official-swing.jpg) **可以直接当图片附件发**——看图比读文字准；**仓库链接别发**——它读不到会编。
 
+## 先看图，再动手
+
+参考图 [`refs/official-swing.jpg`](refs/official-swing.jpg) 不是可选材料。动笔前先在图上确认：正面还是侧面、几只耳朵、爪子抓在哪、绳子和板大概什么角度、狗占多大。
+
+不看图凭文字描述画，出来的会是「可爱小动物」而不是那只狗——2026-11-29 到 30 日的十一版提交里，栽得最多的就是这一步。
+
 ## 目标是哪只狗
 
 **线条小狗 Maltese** —— 韩国插画师 **moonlab_studio** 创作的卡通 IP（Instagram [@moonlab_studio](https://www.instagram.com/moonlab_studio/)）。
