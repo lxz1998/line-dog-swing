@@ -1,0 +1,16 @@
+{
+  "id": "009",
+  "method": "纯代码手绘：Pillow 逐笔画线条小狗与秋千，绕画外汇聚点做透视缩放实现前后荡（零生成模型）",
+  "model": "MiniMax-M3.1-Flash（MiniMax Code 网页版，思考强度 Max）",
+  "model_claimed": null,
+  "channel": "free-web",
+  "tools": ["code-exec", "web-browse", "saw-reference-image"],
+  "reconstructed": "none",
+  "reconstruction_note": "",
+  "date": "2026-12-05",
+  "wall_time": "50m33s",
+  "attempts": 6,
+  "self_verdict": "「缩到 100×86 还能分清狗、绳、板，脸和眼睛、笑都在；但一眼是不是那只线条小狗不替判分人下结论——这一版的脸是照量出来的比例手画的，毛边手感与帽子格纹跟官图仍有差距。」",
+  "human_verdict": "pending",
+  "note": "两条生成通道都被额度挡在任务创建前（图像模型 402，需 ≥100 充值 credits；MiniMax-H3 768P/5s 报价 347 credits），未扣费。本版为零成本代码手绘。h3-prompt.txt 留在网页沙箱，未随导出；思考记录见 THINKING.md（网页 DOM 展开后抓取，50 段 / 369,598 字）。"
+}
