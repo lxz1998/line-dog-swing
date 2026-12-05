@@ -114,18 +114,18 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 
 > ⚠️ 001–004 是按**旧题面**（错误地要求侧视）判的，结论作废，只留作过程记录。现行题面按官方姿态：正面、两爪抓绳、无横梁。
 
-| # | 方法 | 结论 | 备注 |
-|---|---|---|---|
-| [000](submissions/000-baseline/) | Pillow 矢量绘制 + 刚体旋转，24 帧 | 未通过（作者自评） | 100×86 下糊成一团 |
-| [001](submissions/001-free-chatgpt/) | 免费版 ChatGPT 写的 Pillow 脚本，贝塞尔路径 | 待判 | 结构对、狗够大；头是正面嘴脸是侧面，爪子没搭上绳 |
-| [002](submissions/002-free-chatgpt-round2/) | 同一模型，收到两条修正后重写 | 未通过（作者自评） | 单耳、爪锁绳都改对了；头变大 40% 吃掉身体，比 001 更差 |
-| [003](submissions/003-gemini-hydrogen/) | Gemini 4 Hydrogen，带浏览器，直接交 GIF | 未通过（观察） | 格式最干净、确实在摆；但整张脸是正面，是「可爱小动物」不是那只狗 |
-| [004](submissions/004-gemini-hydrogen-round2/) | 同上，被要求「先去看 IP 再画」 | 未通过（观察） | 造型明显更接近了（蓬松轮廓、黑点眼）；视角仍是正面 |
-| [005](submissions/005-gemini-hydrogen-round3/) | 同上，拿到官方参考图后重做 | 未通过（判分人） | 姿态元素齐了，但头身比、垂耳、毛边、表情、爪子都不是那只狗；绳几乎平行、吊点在画外，摆起来像相机在歪 |
-| [006](submissions/006-claude-sonnet-free/) | 免费版 Claude（Sonnet 5.5 / Effort Extra），clone 仓库、量官图比例后手绘 | 未通过（判分人） | 毛边、垂耳、圆手都有了；但不是那只狗，秋千方向也不对 |
-| [007](submissions/007-claude-sonnet-free-round2/) | 同上（Sonnet 5.5 / Effort Extra），改成前后荡（缩放+上下位移） | 未通过（判分人） | 循环最平、实现了前后荡；但狗仍不对，且「秋千的表现方向」在判分人眼里仍不对 |
-| [008](submissions/008-doubao-seedance/) | 豆包 Seedance 2.0 Mini 文生视频，收卷方抽帧、抠底、裁比例、转 GIF | **通过（判分人）** | **第一个通过的版本**；46 帧整周期 1.92 s；狗是那只狗、方向也对 |
-| [009](submissions/009-mcode-code-drawing/) | MiniMax-M3.1-Flash 读仓库、量官图比例后纯代码手绘（Pillow），透视缩放做前后荡 | 未通过（判分人） | 两条生成通道都被额度挡在任务创建前（图像 402 / H3 347 credits）；格式全过、绳头钉死；但狗像小熊——耳朵、嘴、头身比不是那只狗 |
+| # | 成品 | 方法 | 结论 | 备注 |
+|---|---|---|---|---|
+| [000](submissions/000-baseline/) | <a href="submissions/000-baseline/"><img src="submissions/000-baseline/preview100.png" width="100" alt="000"></a> | Pillow 矢量绘制 + 刚体旋转，24 帧 | 未通过（作者自评） | 100×86 下糊成一团 |
+| [001](submissions/001-free-chatgpt/) | <a href="submissions/001-free-chatgpt/"><img src="submissions/001-free-chatgpt/preview100.png" width="100" alt="001"></a> | 免费版 ChatGPT 写的 Pillow 脚本，贝塞尔路径 | 待判 | 结构对、狗够大；头是正面嘴脸是侧面，爪子没搭上绳 |
+| [002](submissions/002-free-chatgpt-round2/) | <a href="submissions/002-free-chatgpt-round2/"><img src="submissions/002-free-chatgpt-round2/preview100.png" width="100" alt="002"></a> | 同一模型，收到两条修正后重写 | 未通过（作者自评） | 单耳、爪锁绳都改对了；头变大 40% 吃掉身体，比 001 更差 |
+| [003](submissions/003-gemini-hydrogen/) | <a href="submissions/003-gemini-hydrogen/"><img src="submissions/003-gemini-hydrogen/preview100.png" width="100" alt="003"></a> | Gemini 4 Hydrogen，带浏览器，直接交 GIF | 未通过（观察） | 格式最干净、确实在摆；但整张脸是正面，是「可爱小动物」不是那只狗 |
+| [004](submissions/004-gemini-hydrogen-round2/) | <a href="submissions/004-gemini-hydrogen-round2/"><img src="submissions/004-gemini-hydrogen-round2/preview100.png" width="100" alt="004"></a> | 同上，被要求「先去看 IP 再画」 | 未通过（观察） | 造型明显更接近了（蓬松轮廓、黑点眼）；视角仍是正面 |
+| [005](submissions/005-gemini-hydrogen-round3/) | <a href="submissions/005-gemini-hydrogen-round3/"><img src="submissions/005-gemini-hydrogen-round3/preview100.png" width="100" alt="005"></a> | 同上，拿到官方参考图后重做 | 未通过（判分人） | 姿态元素齐了，但头身比、垂耳、毛边、表情、爪子都不是那只狗；绳几乎平行、吊点在画外，摆起来像相机在歪 |
+| [006](submissions/006-claude-sonnet-free/) | <a href="submissions/006-claude-sonnet-free/"><img src="submissions/006-claude-sonnet-free/preview100.png" width="100" alt="006"></a> | 免费版 Claude（Sonnet 5.5 / Effort Extra），clone 仓库、量官图比例后手绘 | 未通过（判分人） | 毛边、垂耳、圆手都有了；但不是那只狗，秋千方向也不对 |
+| [007](submissions/007-claude-sonnet-free-round2/) | <a href="submissions/007-claude-sonnet-free-round2/"><img src="submissions/007-claude-sonnet-free-round2/preview100.png" width="100" alt="007"></a> | 同上（Sonnet 5.5 / Effort Extra），改成前后荡（缩放+上下位移） | 未通过（判分人） | 循环最平、实现了前后荡；但狗仍不对，且「秋千的表现方向」在判分人眼里仍不对 |
+| [008](submissions/008-doubao-seedance/) | <a href="submissions/008-doubao-seedance/"><img src="submissions/008-doubao-seedance/preview100.png" width="100" alt="008"></a> | 豆包 Seedance 2.0 Mini 文生视频，收卷方抽帧、抠底、裁比例、转 GIF | **通过（判分人）** | **第一个通过的版本**；46 帧整周期 1.92 s；狗是那只狗、方向也对 |
+| [009](submissions/009-mcode-code-drawing/) | <a href="submissions/009-mcode-code-drawing/"><img src="submissions/009-mcode-code-drawing/preview100.png" width="100" alt="009"></a> | MiniMax-M3.1-Flash 读仓库、量官图比例后纯代码手绘（Pillow），透视缩放做前后荡 | 未通过（判分人） | 两条生成通道都被额度挡在任务创建前（图像 402 / H3 347 credits）；格式全过、绳头钉死；但狗像小熊——耳朵、嘴、头身比不是那只狗 |
 
 ## 仓库结构
 
