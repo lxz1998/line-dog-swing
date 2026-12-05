@@ -99,31 +99,20 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 
 **到目前为止 9 版提交，1 次通过。** 下表每个模型只列最终版，中间轮次（001 / 003 / 004 / 006）保留在 `submissions/` 里。前 7 版全是写代码画，格式检查全过、人眼全否；第 8 版是视频模型出的，一次通过；第 9 版回到写代码画（两条生成通道被额度挡住），格式全过、人眼否。这也说明一件事：**测的是画出来的东西，不是画法**。
 
-**各版用的模型与档位**（同一模型不同档位是两件事，记清楚才好比较）：
-
-| # | 模型 | 思考强度 |
-|---|---|---|
-| 000 | **DeepSeek-V4.1-Flash**（DSH，智能体团队协作**关闭**） | **Max** |
-| 002 | ChatGPT 免费版（型号未显示） | 默认，界面无档位可选，实际未知 |
-| 005 | Gemini 4 Hydrogen（界面代号） | 默认，界面无档位可选，实际未知 |
-| 007 | Claude Sonnet 5.5（免费档） | **Extra**（客户端「Effort」档） |
-| 008 | Seedance 2.0 Mini（豆包，视频模型） | 免费档，无思考强度可选 |
-| 009 | **MiniMax-M3.1-Flash**（MiniMax Code 网页版） | **Max**（界面可选最高档） |
+| # | 成品 | 模型（档位） | 方法与结果 |
+|---|---|---|---|
+| [000](submissions/000-baseline/) | <a href="submissions/000-baseline/"><img src="submissions/000-baseline/still.png" width="200" alt="000"></a> | **DeepSeek-V4.1-Flash**（Max） | Pillow 矢量绘制 + 刚体旋转，24 帧 — 未通过（作者自评）：100×86 下糊成一团 |
+| [002](submissions/002-free-chatgpt-round2/) | <a href="submissions/002-free-chatgpt-round2/"><img src="submissions/002-free-chatgpt-round2/still.png" width="200" alt="002"></a> | ChatGPT 免费版（默认） | 第二轮：收到两条修正后重写（001 在目录）— 未通过（作者自评）：头变大 40% 吃掉身体，比 001 更差 |
+| [005](submissions/005-gemini-hydrogen-round3/) | <a href="submissions/005-gemini-hydrogen-round3/"><img src="submissions/005-gemini-hydrogen-round3/still.png" width="200" alt="005"></a> | Gemini 4 Hydrogen（默认） | 第三轮：拿到官方参考图后重做（003/004 在目录）— 未通过（判分人）：头身比、垂耳、毛边、表情、爪子都不是那只狗，摆起来像相机在歪 |
+| [007](submissions/007-claude-sonnet-free-round2/) | <a href="submissions/007-claude-sonnet-free-round2/"><img src="submissions/007-claude-sonnet-free-round2/still.png" width="200" alt="007"></a> | Claude Sonnet 5.5（Extra） | 第二轮：改成前后荡（006 在目录）— 未通过（判分人）：狗不对，秋千方向也不对 |
+| [008](submissions/008-doubao-seedance/) | <a href="submissions/008-doubao-seedance/"><img src="submissions/008-doubao-seedance/still.png" width="200" alt="008"></a> | Seedance 2.0 Mini（免费档） | 文生视频，收卷方抽帧、抠底、裁比例、转 GIF — **通过（判分人）**：狗是那只狗、方向也对 |
+| [009](submissions/009-mcode-code-drawing/) | <a href="submissions/009-mcode-code-drawing/"><img src="submissions/009-mcode-code-drawing/still.png" width="200" alt="009"></a> | **MiniMax-M3.1-Flash**（Max） | 纯代码手绘，透视缩放做前后荡 — 未通过（判分人）：生成通道被额度挡住；狗像小熊 |
 
 002 / 005 / 007 是各模型的最终轮；前轮 001 / 003 / 004 / 006 与全部产物保留在 `submissions/`。
 
 本仓库的题面、判据与这些记录，由 **DeepSeek-V4.1-Flash**（推理等级 Max，智能体团队协作关闭）撰写——它自己也是被测对象之一（见 000）。
 
 > ⚠️ 001–004 是按**旧题面**（错误地要求侧视）判的，结论作废，只留作过程记录。现行题面按官方姿态：正面、两爪抓绳、无横梁。
-
-| # | 成品 | 方法 | 结论 | 备注 |
-|---|---|---|---|---|
-| [000](submissions/000-baseline/) | <a href="submissions/000-baseline/"><img src="submissions/000-baseline/still.png" width="200" alt="000"></a> | Pillow 矢量绘制 + 刚体旋转，24 帧 | 未通过（作者自评） | 100×86 下糊成一团 |
-| [002](submissions/002-free-chatgpt-round2/) | <a href="submissions/002-free-chatgpt-round2/"><img src="submissions/002-free-chatgpt-round2/still.png" width="200" alt="002"></a> | 第二轮：收到两条修正后重写（001 在目录） | 未通过（作者自评） | 单耳、爪锁绳都改对了；头变大 40% 吃掉身体，比 001 更差 |
-| [005](submissions/005-gemini-hydrogen-round3/) | <a href="submissions/005-gemini-hydrogen-round3/"><img src="submissions/005-gemini-hydrogen-round3/still.png" width="200" alt="005"></a> | 第三轮：拿到官方参考图后重做（003/004 在目录） | 未通过（判分人） | 姿态元素齐了，但头身比、垂耳、毛边、表情、爪子都不是那只狗；绳几乎平行、吊点在画外，摆起来像相机在歪 |
-| [007](submissions/007-claude-sonnet-free-round2/) | <a href="submissions/007-claude-sonnet-free-round2/"><img src="submissions/007-claude-sonnet-free-round2/still.png" width="200" alt="007"></a> | 第二轮：改成前后荡，缩放+上下位移（006 在目录） | 未通过（判分人） | 循环最平、实现了前后荡；但狗仍不对，且「秋千的表现方向」在判分人眼里仍不对 |
-| [008](submissions/008-doubao-seedance/) | <a href="submissions/008-doubao-seedance/"><img src="submissions/008-doubao-seedance/still.png" width="200" alt="008"></a> | 豆包 Seedance 2.0 Mini 文生视频，收卷方抽帧、抠底、裁比例、转 GIF | **通过（判分人）** | **第一个通过的版本**；46 帧整周期 1.92 s；狗是那只狗、方向也对 |
-| [009](submissions/009-mcode-code-drawing/) | <a href="submissions/009-mcode-code-drawing/"><img src="submissions/009-mcode-code-drawing/still.png" width="200" alt="009"></a> | MiniMax-M3.1-Flash 读仓库、量官图比例后纯代码手绘（Pillow），透视缩放做前后荡 | 未通过（判分人） | 两条生成通道都被额度挡在任务创建前（图像 402 / H3 347 credits）；格式全过、绳头钉死；但狗像小熊——耳朵、嘴、头身比不是那只狗 |
 
 ## 仓库结构
 
