@@ -120,6 +120,8 @@ AI 想怎么推理、要不要自建一套自评标准，是它自己的事。�
 
 样本只有 000 基线 + 001–009 九版，1 次通过；单一判分人、二值、无评分者间一致性；008 没经过这份框架检验。它描述的是这批产物卡在哪，不是模型的通过率。
 
+模型与壳的关系、为什么这里要记 `channel` / `tools`，见 [docs/model-and-harness.md](docs/model-and-harness.md)。
+
 ## 仓库结构
 
 ```
@@ -129,6 +131,8 @@ PROMPT.md          精简题面（1500 字，免费模型/无工具用这个）
 PROMPT.en.md       Compact prompt (English)
 JUDGING.md         人眼判据，判分说明
 docs/RUNNING.md    三种交卷方式，免费额度怎么不烧光
+docs/what-it-tests.md    观察框架：这批产物卡在哪一步（不参与判分）
+docs/model-and-harness.md  模型与壳：为什么记录 channel / tools
 refs/README.md     目标形象指路（不托管原图，为什么）
 docs/why.md        这道题怎么来的、前四次失败长什么样
 submissions/       一次尝试一个目录；`_TEMPLATE/` 是 meta.json 模板与字段说明
